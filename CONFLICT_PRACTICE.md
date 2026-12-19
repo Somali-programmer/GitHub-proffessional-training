@@ -1,3 +1,3 @@
 # Merge Conflict Practice
 
-Project Status: Original
+Project Status: Completed
